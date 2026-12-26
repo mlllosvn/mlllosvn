@@ -1,3 +1,13 @@
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d7097c6d-b525-461f-95fd-e061d951bfdd" width="400" />
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/82f21bd2-abc8-4c78-b82f-d2702fed5a93" width="400" />
+    </td>
+  </tr>
+</table>
 
 
 ## whotfilv
@@ -37,20 +47,6 @@
 
 
 
-## skill issues
-
-<br>
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/d7097c6d-b525-461f-95fd-e061d951bfdd" width="400" />
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/82f21bd2-abc8-4c78-b82f-d2702fed5a93" width="400" />
-    </td>
-  </tr>
-</table>
 
 <br>
 
