@@ -41,13 +41,13 @@
 
 <br>
 
-<table>
+<table align="center">
   <tr>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=mlllosVn&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=FFFFFF&icon_color=00FF41" />
+      <img src="https://github.com/user-attachments/assets/d7097c6d-b525-461f-95fd-e061d951bfdd" width="400" />
     </td>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mlllosVn&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=FFFFFF&langs_count=6" />
+      <img src="https://github.com/user-attachments/assets/82f21bd2-abc8-4c78-b82f-d2702fed5a93" width="400" />
     </td>
   </tr>
 </table>
